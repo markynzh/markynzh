@@ -5,7 +5,7 @@
 
 ---
 
-# Hello, I'm Marcos! 👋
+# Hello, I'm Marcos! 
 
 Software Engineering student at the University of the Federal District (UnDF) · Brasília, Brazil
 
@@ -95,8 +95,8 @@ I am a developer focused on building useful solutions, with a special interest i
 
 ## Activities
 
-- 🔭 Extension scholar on the **Céu para Todos** project (UnDF), focused on inclusive astronomy.
-- 📚 Additional training: Java Development (FIAP) and Introduction to Capital Markets (PUCRS).
+- Extension scholar on the **Céu para Todos** project (UnDF), focused on inclusive astronomy.
+- Additional training: Java Development (FIAP) and Introduction to Capital Markets (PUCRS).
   
 ---
 

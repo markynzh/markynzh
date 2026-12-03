@@ -5,7 +5,7 @@
 
 ---
 
-# Olá, eu sou o Marcos! 👋
+# Olá, eu sou o Marcos! 
 
 Estudante de Engenharia de Software na Universidade do Distrito Federal (UnDF) · Brasília, Brasil
 
@@ -95,8 +95,8 @@ Sou um desenvolvedor focado em construir soluções úteis, com interesse especi
 
 ## Atividades
 
-- 🔭 Bolsista de extensão no projeto **Céu para Todos** (UnDF), em astronomia inclusiva.
-- 📚 Formação complementar: Java Development (FIAP) e Introdução ao Mercado de Capitais (PUCRS).
+- Bolsista de extensão no projeto **Céu para Todos** (UnDF), em astronomia inclusiva.
+- Formação complementar: Java Development (FIAP) e Introdução ao Mercado de Capitais (PUCRS).
 
 ---
 

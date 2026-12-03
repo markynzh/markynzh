@@ -5,7 +5,7 @@
 
 ---
 
-# Olá, eu sou o Marcos! 
+# Olá, eu sou o Marcos! 👋
 
 Estudante de Engenharia de Software na Universidade do Distrito Federal (UnDF) · Brasília, Brasil
 
@@ -24,10 +24,12 @@ Sou um desenvolvedor focado em construir soluções úteis, com interesse especi
 
 ## Tecnologias e Ferramentas
 
-- **Linguagens:** Java | Dart | C | SQL | HTML | CSS
-- **Desenvolvimento:** Desktop (Java Swing) | Mobile (Flutter) | POO (Programação Orientada a Objetos) | Padrão DAO | Modelagem relacional
-- **Banco de dados:** MySQL | JDBC
-- **Ferramentas e Ambiente:** Git | GitHub | IntelliJ IDEA | VS Code
+<p>
+  <img src="https://skillicons.dev/icons?i=java,dart,c,flutter,mysql,html,css,git,github,idea,vscode" alt="Linguagens, frameworks e ferramentas" />
+</p>
+
+- **Desenvolvimento:** Java Swing (desktop) | JDBC | SQL
+- **Conceitos:** Programação Orientada a Objetos (POO) | Padrão DAO | Modelagem relacional | Interfaces acessíveis
 
 ---
 
@@ -93,13 +95,13 @@ Sou um desenvolvedor focado em construir soluções úteis, com interesse especi
 
 ## Atividades
 
-- Bolsista de extensão no projeto **Céu para Todos** (UnDF), em astronomia inclusiva.
-- Formação complementar: Java Development (FIAP) e Introdução ao Mercado de Capitais (PUCRS).
-- Participação na OBMEP, nas Olimpíadas Brasileiras de Astronomia e no Fórum de Extensão do Instituto de Ciências Exatas da UnB (2026).
+- 🔭 Bolsista de extensão no projeto **Céu para Todos** (UnDF), em astronomia inclusiva.
+- 📚 Formação complementar: Java Development (FIAP) e Introdução ao Mercado de Capitais (PUCRS).
+- 🏆 Participação na OBMEP, nas Olimpíadas Brasileiras de Astronomia e no Fórum de Extensão do Instituto de Ciências Exatas da UnB (2026).
 
 ---
 
 ## Contatos
 
 [![Email](https://img.shields.io/badge/Email-mrafaband@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrafaband@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos_Rafael-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/(https://www.linkedin.com/in/marcos-rafael-17a4913b8/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos_Rafael-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)

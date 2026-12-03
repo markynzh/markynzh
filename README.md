@@ -102,4 +102,4 @@ Sou um desenvolvedor focado em construir soluções úteis, com interesse especi
 ## Contatos
 
 [![Email](https://img.shields.io/badge/Email-mrafaband@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrafaband@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos_Rafael-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos_Rafael-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/(https://www.linkedin.com/in/marcos-rafael-17a4913b8/))

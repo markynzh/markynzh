@@ -97,8 +97,7 @@ I am a developer focused on building useful solutions, with a special interest i
 
 - 🔭 Extension scholar on the **Céu para Todos** project (UnDF), focused on inclusive astronomy.
 - 📚 Additional training: Java Development (FIAP) and Introduction to Capital Markets (PUCRS).
-- 🏆 Took part in OBMEP, the Brazilian Astronomy Olympiads and the UnB Exact Sciences Institute Extension Forum (2026).
-
+  
 ---
 
 ## Contact

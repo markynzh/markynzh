@@ -5,7 +5,7 @@
 
 ---
 
-# Hello, I'm Marcos! 
+# Hello, I'm Marcos! 👋
 
 Software Engineering student at the University of the Federal District (UnDF) · Brasília, Brazil
 
@@ -24,10 +24,12 @@ I am a developer focused on building useful solutions, with a special interest i
 
 ## Technologies and Tools
 
-- **Languages:** Java | Dart | C | SQL | HTML | CSS
-- **Development:** Desktop (Java Swing) | Mobile (Flutter) | OOP (Object-Oriented Programming) | DAO pattern | Relational modeling
-- **Database:** MySQL | JDBC
-- **Tools & Environment:** Git | GitHub | IntelliJ IDEA | VS Code
+<p>
+  <img src="https://skillicons.dev/icons?i=java,dart,c,flutter,mysql,html,css,git,github,idea,vscode" alt="Languages, frameworks and tools" />
+</p>
+
+- **Development:** Java Swing (desktop) | JDBC | SQL
+- **Concepts:** Object-Oriented Programming (OOP) | DAO pattern | Relational modeling | Accessible interfaces
 
 ---
 
@@ -93,13 +95,13 @@ I am a developer focused on building useful solutions, with a special interest i
 
 ## Activities
 
-- Extension scholar on the **Céu para Todos** project (UnDF), focused on inclusive astronomy.
-- Additional training: Java Development (FIAP) and Introduction to Capital Markets (PUCRS).
-- Took part in OBMEP, the Brazilian Astronomy Olympiads and the UnB Exact Sciences Institute Extension Forum (2026).
+- 🔭 Extension scholar on the **Céu para Todos** project (UnDF), focused on inclusive astronomy.
+- 📚 Additional training: Java Development (FIAP) and Introduction to Capital Markets (PUCRS).
+- 🏆 Took part in OBMEP, the Brazilian Astronomy Olympiads and the UnB Exact Sciences Institute Extension Forum (2026).
 
 ---
 
 ## Contact
 
 [![Email](https://img.shields.io/badge/Email-mrafaband@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrafaband@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos_Rafael-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/marcos-rafael-17a4913b8/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos_Rafael-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
